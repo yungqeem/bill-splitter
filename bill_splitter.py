@@ -1,6 +1,6 @@
 bill = float(input("Bill amount:"))
 tip = float(input("Tip %:"))
-people  = int(input("Number of people:"))
+people = int(input("Number of people:"))
 while people < 1:
     print("Please type 1 or more")
     people = int(input("Number of people:"))
