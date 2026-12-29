@@ -1,6 +1,6 @@
 # Bill Splitter
 
-Calculates the total share of the number of people
+Calculates how much each person pays when a group splits a bill and tip.
 
 ## Why I made it
 
@@ -11,10 +11,9 @@ For cases where you need to split the bill evenly amongst people
 You need Python 3.
 
 ```
-git clone
-https://github.com/yungqeem/bill-splitter.git
-cd bill splitter
-python3 bill splitter.py
+git clone https://github.com/yungqeem/bill-splitter.git
+cd bill-splitter
+python3 bill_splitter.py
 ```
 
 ## Example
